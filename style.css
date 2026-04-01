@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ffb6c1, #ffc0cb);
+    text-align: center;
+    color: #fff;
+}
+
+header {
+    padding: 50px 20px;
+}
+
+h1 {
+    font-size: 3em;
+    color: #ff1493;
+}
+
+.cake {
+    font-size: 80px;
+    margin: 20px 0;
+}
+
+.message {
+    font-size: 1.2em;
+    margin: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1em;
+    border: none;
+    border-radius: 20px;
+    background: #ff69b4;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background: #ff1493;
+}
+
+.hidden {
+    display: none;
+    margin-top: 30px;
+    padding: 20px;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin: 10px;
+}
+
+.love-message {
+    max-width: 600px;
+    margin: auto;
+    font-size: 1.1em;
+    line-height: 1.6;
+    background: rgba(255,255,255,0.2);
+    padding: 20px;
+    border-radius: 15px;
+}
